@@ -1,0 +1,43 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npx kill-port:*)",
+      "Bash(ls -la /c/arcade-ged-mobile/arcadeGedMobile/*.*)",
+      "WebSearch",
+      "WebFetch(domain:www.npmjs.com)",
+      "WebFetch(domain:github.com)",
+      "WebFetch(domain:react-native-documents.github.io)",
+      "WebFetch(domain:blog.logrocket.com)",
+      "Bash(npm install:*)",
+      "Bash(npm ls:*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/Libraries/BatchedBridge -name NativeModules*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/Libraries/EventEmitter -name *.js)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/android/src/main/java/com/facebook/react -name ReactContextBaseJavaModule*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native -name *.aar)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/ReactAndroid/src/main -name ReactContextBaseJavaModule*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/ReactAndroid/src/main -name ReactPackage*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/ReactAndroid/src/main -name BaseReactPackage*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/ReactAndroid/src/main -name ActivityEventListener*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/ReactAndroid/src/main -name BaseActivityEventListener*)",
+      "Bash(find /c/AI_Donncha/testClaude/ArcMob/node_modules/react-native/ReactAndroid/src/main -name ReactModuleInfo*)",
+      "Bash(npx jest:*)",
+      "Bash(find ~/.claude/agents/ /c/AI_Donncha/testClaude/ArcMob/.claude/agents/ -name test-engineer*)",
+      "Bash(npm test:*)",
+      "Bash(curl -L \"https://fonts.gstatic.com/s/audiowide/v20/l7gdbjpo0cum0ckerWCtkQXPExpQA-g.woff2\" -o C:/AI_Donncha/testClaude/ArcMob/src/assets/fonts/Audiowide-Regular.woff2)",
+      "Bash(curl -s \"https://fonts.googleapis.com/css2?family=Audiowide\" -A \"Mozilla/5.0\")",
+      "Bash(curl -L \"https://fonts.gstatic.com/s/audiowide/v22/l7gdbjpo0cum0ckerWCtkQ.ttf\" -o \"C:/AI_Donncha/testClaude/ArcMob/src/assets/fonts/Audiowide-Regular.ttf\")",
+      "Bash(npx react-native-asset:*)",
+      "Bash(curl -s \"https://fonts.googleapis.com/css2?family=Dancing+Script&display=swap\" -H \"User-Agent: Mozilla/5.0\")",
+      "Bash(curl -L \"https://fonts.gstatic.com/s/dancingscript/v29/If2cXTr6YS-zF4S-kcSWSVi_sxjsohD9F50Ruu7BMSoHTQ.ttf\" -o \"C:/AI_Donncha/testClaude/ArcMob/src/assets/fonts/DancingScript-Regular.ttf\")",
+      "Bash(curl -L \"https://fonts.google.com/download?family=Syncopate\" -o \"C:/AI_Donncha/testClaude/ArcMob/src/assets/fonts/Syncopate.zip\")",
+      "Bash(unzip -o Syncopate.zip \"*.ttf\")",
+      "Bash(rm Syncopate.zip)",
+      "Bash(ls *.ttf)",
+      "WebFetch(domain:fonts.googleapis.com)",
+      "Bash(curl -o \"Syncopate-Regular.ttf\" \"https://fonts.gstatic.com/s/syncopate/v24/pe0sMIuPIYBCpEV5eFdyAg.ttf\")",
+      "Bash(curl -o \"Syncopate-Bold.ttf\" \"https://fonts.gstatic.com/s/syncopate/v24/pe0pMIuPIYBCpEV5eFdKvtKaAw.ttf\")",
+      "Bash(node:*)",
+      "Bash(npx tsc:*)"
+    ]
+  }
+}
